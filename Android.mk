@@ -1,0 +1,16 @@
+LOCAL_PATH := $(call my-dir)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := prebuilt_kernel
+LOCAL_SRC_FILES := prebuilt/Image.gz-dtb
+LOCAL_MODULE_CLASS := ETC
+LOCAL_MODULE_PATH := $(TARGET_OUT_INTERMEDIATES)
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := prebuilt_dtbo
+LOCAL_SRC_FILES := prebuilt/dtbo.img
+LOCAL_MODULE_CLASS := ETC
+LOCAL_MODULE_PATH := $(TARGET_OUT_INTERMEDIATES)
+include $(BUILD_PREBUILT)
+
